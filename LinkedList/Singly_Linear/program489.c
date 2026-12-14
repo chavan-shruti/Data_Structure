@@ -1,0 +1,117 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+#pragma pack(1)
+
+typedef struct node
+{
+  int data ;                                   
+  struct node *next ;  
+
+}NODE , *PNODE , **PPNODE;   //in-line typedef 
+
+
+void InsertFirst( PPNODE first ,int iNo)   
+{
+  
+      PNODE newn = NULL ; // pointer banla 
+
+    newn = (PNODE)malloc(sizeof(NODE));  //memory allocate 
+
+    newn->data= iNo;                  // node initialize
+    newn->next = NULL ; 
+
+    if(*first == NULL)   // indicates LL is empty 
+    {
+        *first = newn ;  //    head madhe 1st node cha address taktoy 
+    }
+
+    else     //if LL contains atleast one node 
+    {
+          
+    }
+
+
+}
+
+void InsertLast( PPNODE first ,int iNo)
+{
+    
+    PNODE newn = NULL ; // pointer banla 
+
+    newn = (PNODE)malloc(sizeof(NODE));  //memory allocate 
+
+    newn->data= iNo;                  // node initialize
+    newn->next = NULL ; 
+
+    if(*first == NULL)   // indicates LL is empty 
+    {
+        *first = newn ;  //    head madhe 1st node cha address taktoy 
+    }
+
+    else     //if LL contains atleast one node 
+    {
+          
+    }
+
+     
+
+}
+
+void Display(PNODE first)  // non modifiable tf , head is passed , tf gyala PNODE 
+{
+
+
+}
+
+int Count( PNODE first)
+{
+   
+  return 0 ; 
+}
+
+
+int main()
+{
+
+  PNODE head = NULL ;   //pt sir 
+  int iRet = 0 ;  // count chi retun
+
+   InsertFirst(&head,51);                // modifiable LL tf, &head is passed 
+   InsertFirst(&head,21);
+   InsertFirst(&head,11);       
+  //data will be like 11 --> 21 --> 51 
+
+    Display(head);
+    iRet = Count(head);
+
+    printf("Number of nodes are : %d\n", iRet); 
+
+   InsertLast(&head,101) ;
+   InsertLast(&head ,111);
+   InsertLast(&head ,121) ;
+   // data will be 101 --> 111 --> 121
+ 
+   Display(head);
+
+    
+    return 0 ;
+}
+
+/*
+
+Insertion + Deletion :
+
+LL empty :  if 
+
+LL atleast 1 node : else 
+
+allocate memory for node 
+initialize node 
+
+
+for insertlast , we have to travel whole node 
+
+inserlast ani inserfirst cha (memory allocation and if part is same )
+
+*/
