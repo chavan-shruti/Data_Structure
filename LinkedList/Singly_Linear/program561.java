@@ -1,0 +1,42 @@
+
+class node 
+{
+   public int data ;
+   public node next ;
+
+   public node ( int no )
+   {
+       this.data = no ;
+      this.next = null ; 
+   }
+
+}
+
+class SinglyLL
+{
+   public node first ;
+   public int iCount ;
+
+   public SinglyLL()
+   {
+      this.first = null ;
+      this.iCount = 0 ;
+
+      System.out.println("object gets created : ");
+   }
+
+
+
+}
+
+public class program561
+{
+   public static void main(String a [])
+   {
+     
+    SinglyLL obj = new SinglyLL() ;
+
+
+   }
+
+}
